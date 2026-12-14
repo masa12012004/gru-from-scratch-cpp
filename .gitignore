@@ -1,0 +1,21 @@
+# ── Market data — not redistributed; regenerate with python/fetch_eurusd.py ──
+data/*.csv
+
+# ── Build output ────────────────────────────────────────────────────────
+bin/
+*.exe
+*.o
+*.obj
+*.out
+
+# ── Python ──────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ── Editors / OS ────────────────────────────────────────────────────────
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
